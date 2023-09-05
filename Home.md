@@ -7,4 +7,7 @@
 
 ## Daily Scrum
 * [2023년 9월 04일(월)](https://github.com/FRONTENDSCHOOL6/Mconcept/wiki/%5BDaily-Scrum%5D-2023%EB%85%84-9%EC%9B%94-04%EC%9D%BC(%EC%9B%94))
-
+* [2023년 9월 05일(화)](https://github.com/FRONTENDSCHOOL6/Mconcept/wiki/%5BDaily-Scrum%5D-2023%EB%85%84-9%EC%9B%94-05%EC%9D%BC(%ED%99%94))
+* [2023년 9월 06일(수)](https://github.com/FRONTENDSCHOOL6/Mconcept/wiki/%5BDaily-Scrum%5D-2023%EB%85%84-9%EC%9B%94-06%EC%9D%BC(%EC%88%98))
+* [2023년 9월 07일(목)](https://github.com/FRONTENDSCHOOL6/Mconcept/wiki/%5BDaily-Scrum%5D-2023%EB%85%84-9%EC%9B%94-07%EC%9D%BC(%EB%AA%A9))
+* [2023년 9월 08일(금)](https://github.com/FRONTENDSCHOOL6/Mconcept/wiki/%5BDaily-Scrum%5D-2023%EB%85%84-9%EC%9B%94-08%EC%9D%BC(%EA%B8%88))
