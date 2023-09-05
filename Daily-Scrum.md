@@ -1,6 +1,4 @@
-## Home
-* [2023.09.05(화)](https://github.com/FRONTENDSCHOOL6/Mconcept)
-
+### 2023.09.05(화)
 
 한 일(✅), 진행 중 이슈 사항(🚨)
 
