@@ -1,3 +1,8 @@
+## Daily Scrum
+* [2023년 9월 04일(월)](https://github.com/FRONTENDSCHOOL6/Mconcept/wiki/Daily-Scrum)
+
+
+
 
 한 일(✅), 진행 중 이슈 사항(🚨)
 
