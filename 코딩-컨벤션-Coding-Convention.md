@@ -15,7 +15,7 @@
 * 함수명을 작성할 때는 동사+명사 형태로 구성한다.
 * ex) getUserInfomation()
 
-## Boolean 타입의 변수명 (return 값)
+## Boolean 타입의 변수명or함수명 (return 값)
 is 라는 접두사(prefix) 를 사용 - (has를 사용하지 않음)
 * isHuman = True    # 사람인지 아닌지
 * isAnimal = False  # 동물인지 아닌지
@@ -167,6 +167,7 @@ function getResult() {
 ## 들여쓰기 (indent)
 공백 문자 2개
 * tab 방식
+* spacebar는 사용하지 않는다.
 
 ## 주석 규칙
 * 주석은 설명하려는 구문에 맞춰 들여쓰기 한다.
