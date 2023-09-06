@@ -76,10 +76,10 @@
 **📝 컴포넌트 이외의 파일**
 
 - 컴포넌트가 아닌 파일은 camelCase 스타일을 적용한다.
-    - 예시 **🛤️ :**  `fetchApi.jsx`
+    - 예시 **🛤️ :**  `fetchApi.js`
 
 - 스타일 시트 파일(CSS)은 스타일 시트 적용할 파일명과 동일하게 맞춘다.
     - 예시 **🛤️ :**  `Header.css`
 
 - 컴포넌트 폴더의 컨벤션은 PacalCase 으로 작성한다.
-    - 예시 **🛤️ :**  `components/Button`
+    - 예시 **🛤️ :**  `components/Buttons(복수)`
