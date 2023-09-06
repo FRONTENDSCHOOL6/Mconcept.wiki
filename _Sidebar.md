@@ -1,8 +1,8 @@
 ## [Home](https://github.com/FRONTENDSCHOOL6/Mconcept/wiki)
 ## Convention
-* [📝 코딩 컨벤션 Coding Convention](https://github.com/FRONTENDSCHOOL6/Mconcept/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98-Coding-Convention)
-* [📝 커밋 컨벤션 Commit Convention](https://github.com/FRONTENDSCHOOL6/Mconcept/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98-Commit-Convention)
-* [📝 폴더,파일 컨벤션 Folder,File Convention](https://github.com/FRONTENDSCHOOL6/Mconcept/wiki/%ED%8F%B4%EB%8D%94,-%ED%8C%8C%EC%9D%BC-%EC%BB%A8%EB%B2%A4%EC%85%98-Folder-File-Convention)
+* [📝 코딩 컨벤션](https://github.com/FRONTENDSCHOOL6/Mconcept/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98-Coding-Convention)
+* [📝 커밋 컨벤션](https://github.com/FRONTENDSCHOOL6/Mconcept/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98-Commit-Convention)
+* [📝 폴더,파일 컨벤션](https://github.com/FRONTENDSCHOOL6/Mconcept/wiki/%ED%8F%B4%EB%8D%94,-%ED%8C%8C%EC%9D%BC-%EC%BB%A8%EB%B2%A4%EC%85%98-Folder-File-Convention)
 
 ## Daily Scrum
 * [2023년 9월 04일(월)](https://github.com/FRONTENDSCHOOL6/Mconcept/wiki/%5BDaily-Scrum%5D-2023%EB%85%84-9%EC%9B%94-04%EC%9D%BC(%EC%9B%94))
