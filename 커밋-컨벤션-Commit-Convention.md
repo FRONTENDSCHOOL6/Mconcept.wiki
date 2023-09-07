@@ -4,8 +4,7 @@
 * 본문
 
 ## 예시
-* [Fix] data 수정 #16
-* [Feat] counting 기능 추가 #20 <br>
+* [Feat] counting 기능 추가 #20 <br><br>
 변수 a를 counting으로 설정하였고, <br>
 count함수에 기능을 추가하였습니다.
 
