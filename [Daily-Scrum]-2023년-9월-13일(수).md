@@ -28,7 +28,7 @@
 <br/>
 
 ### 이수연
-- ✅ 상품상세페이지 review 버튼 구현
+- ✅ 상품상세페이지 review tab 버튼 구현
 - 상품상세페이지 "DETAIL", "REVIEW", "Q&A", "RETURN & DELIVERY" 마크업 완성하기
 
 
