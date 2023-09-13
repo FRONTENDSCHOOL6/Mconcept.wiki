@@ -28,8 +28,8 @@
 <br/>
 
 ### 이수연
-- ✅ 진행완료
-- 진행중
+- ✅ 상품상세페이지 review 버튼 구현
+- 상품상세페이지 "DETAIL", "REVIEW", "Q&A", "RETURN & DELIVERY" 마크업 완성하기
 
 
 <br/>
