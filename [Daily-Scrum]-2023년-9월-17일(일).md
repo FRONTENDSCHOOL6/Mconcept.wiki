@@ -47,4 +47,4 @@
 - ProductSort
 4. ProductItems (필터 하단, 상품 리스트)
 - ProductLabel (조건부 렌더링)
-5.ProductPageNation (상품 리스트 최하단)
+5. ProductPageNation (상품 리스트 최하단)
