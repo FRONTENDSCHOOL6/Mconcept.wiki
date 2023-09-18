@@ -43,7 +43,7 @@
 - ProductCheckbox
 - ProductFilterButton
 3. 오른쪽 하단
-- 상품갯수 (192개) 분리 전
+- 🚨 상품갯수 (192개) 분리 전
 - ProductSort
 4. ProductItems (필터 하단, 상품 리스트)
 - ProductLabel (조건부 렌더링)
