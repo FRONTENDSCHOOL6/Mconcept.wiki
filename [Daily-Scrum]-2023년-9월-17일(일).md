@@ -35,6 +35,16 @@
 <br/>
 
 ### 정지영
-- ✅ 진행완료
-- 진행중
-
+- ✅ ProductItem -> productLabel 조건부 렌더링
+- ✅ ProductFilter 마크업
+- ✅ Category Component 추가 분리
+1. ProductCategory (왼쪽 상단)
+2. ProductFilter (오른쪽 상단)
+- ProductCheckbox
+- ProductFilterButton
+3. 오른쪽 하단
+- 상품갯수 (192개) 분리 전
+- ProductSort
+4. ProductItems (필터 하단, 상품 리스트)
+- ProductLabel (조건부 렌더링)
+5.ProductPageNation (상품 리스트 최하단)
