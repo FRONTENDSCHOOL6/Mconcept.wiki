@@ -44,7 +44,7 @@
 - ProductFilterButton
 3. 오른쪽 하단
 - 🚨 상품갯수 (192개) 분리 전
-- ProductSort
+- ProductSort (신상품순)
 4. ProductItems (필터 하단, 상품 리스트)
 - ProductLabel (조건부 렌더링)
 5. ProductPageNation (상품 리스트 최하단)
