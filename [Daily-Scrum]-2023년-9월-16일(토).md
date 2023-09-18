@@ -35,6 +35,6 @@
 <br/>
 
 ### 정지영
-- ✅ 진행완료
-- 진행중
+- ✅ product item 리스트 렌더링
+- category component 분리
 
