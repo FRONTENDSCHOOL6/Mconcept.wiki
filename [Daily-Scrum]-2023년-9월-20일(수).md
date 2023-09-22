@@ -21,8 +21,8 @@
 <br/>
 
 ### 이준석
-- ✅ 진행완료
-- 진행중
+- ✅ 회원가입 정보 input에 조건에 맞지 않은 값 기입시 incorrect message 나타나는 기능 구현
+- 회원가입 정보 input에 조건에 맞지 않은 값 기입 후 submit 하면 alert 창 뜸
 
 
 <br/>
