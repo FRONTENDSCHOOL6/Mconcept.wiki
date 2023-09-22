@@ -22,7 +22,7 @@
 
 ### 이준석
 - ✅ 회원가입 input:text 서버에 전송기능 완료
-- 회원가입 toast 기능 작업 중
+- 회원가입 incorrect message 기능구현 작업 중
 
 
 <br/>
