@@ -36,4 +36,5 @@
 
 ### 정지영
 - productFilter 기능 구현
+- categoryFilter 컴포넌트 수정
 
