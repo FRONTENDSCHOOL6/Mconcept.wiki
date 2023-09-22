@@ -13,8 +13,10 @@
 <br/>
 
 ### 신승민
-- ✅ 진행완료
-- 진행중
+- ✅ HelmetProvider 설정
+- ✅ 팝업창 글씨 크기 수정
+- ✅ section별 margin값 조정하기
+- ✅ stickyScroll 크기 수정
 
 
 
