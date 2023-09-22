@@ -35,6 +35,5 @@
 <br/>
 
 ### 정지영
-- ✅ 진행완료
-- 진행중
+- ✅ productFilter Brand 기능 구현
 
