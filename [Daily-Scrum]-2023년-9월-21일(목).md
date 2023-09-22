@@ -35,6 +35,5 @@
 <br/>
 
 ### 정지영
-- ✅ 진행완료
-- 진행중
-
+- ✅ suspense, spinner 경로 추가
+- ✅ filter : color 구현
