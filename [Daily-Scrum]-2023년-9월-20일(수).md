@@ -36,4 +36,7 @@
 
 ### 정지영
 - ✅ productFilter Brand 기능 구현
+- ✅ spinner 추가
+- ✅ productCategory 리스트 수정
+
 
