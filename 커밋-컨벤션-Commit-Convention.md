@@ -20,7 +20,7 @@ count함수에 기능을 추가하였습니다.
 |🏗️ [Structure]|[structure] 프로젝트 구조 변경|
 |🐛 [Fix]|[fix] 버그 수정|
 |🚑 [Hotfix]|[hotfix] 치명적인 버그 수정|
-|"♻️ [Refactor]|[refactor] 코드 리팩토링|
+|♻️ [Refactor]|[refactor] 코드 리팩토링|
 |📝 [Doc]|[doc] 문서 작성 및 편집|
 |🎉 [Init]|[init] 초기 커밋 및 프로젝트 세팅|
 |🚀 [Deploy]|[deploy] 프로젝트 배포|
