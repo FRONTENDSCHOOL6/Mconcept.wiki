@@ -30,7 +30,7 @@
 <br/>
 
 ### 이수연
-- Zommlens 기능구현 시도
+- Zoomlens 기능구현 시도
 - detail 페이지 마크업
 - 관리자 페이지 ui 작업
 
