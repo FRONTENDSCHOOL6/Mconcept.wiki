@@ -30,8 +30,9 @@
 <br/>
 
 ### 이수연
-- ✅ 진행완료
-- 진행중
+- ✅ HelmetProvider 설정
+- ✅ DetailProduct 마크업 및 스타일링
+
 
 
 <br/>
